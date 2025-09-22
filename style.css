@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto:wght@500&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Roboto', sans-serif;
+}
+
+html,
+body{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(0deg, #00ffff 2%, #ffff00 100%);
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar{
+    background-color: white;
+    width: 5px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: #87c2fd;
+    border-radius: 6px;
+}
+
+.calculator{
+    height: 550px;
+    width: 500px;
+    background: white;
+    border-radius: 12px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 2px 5px 10px 1px #fafad2;
+}
+
+.output{
+    width: 360px;
+    height: 30px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    box-shadow: 1px 3px 10px 2px #808080;
+    font-size: 1.6rem;
+    font-weight: bold;
+    padding: 11px;
+    cursor: default;
+    transition: 0.3s;
+    margin-top: 130px;
+}
+.output::placeholder{
+    color: black;
+    opacity: 1;
+}
+
+img{
+    height: 20px;
+}
+
+.calculator-btn{
+    height: 100%;
+    width: 100%;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+
+.calculator-btn button{
+    width: 65px;
+    height: 55px;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+    font-weight: 700;
+    font-size: 24px;
+    background: linear-gradient(0deg, #ff8000 13%, #ff8040 88%);
+    color: white;
+    cursor: pointer;
+    transition: 0.6s;
+    margin: 3px;
+}
+.calculator-btn button:hover , .red-btn:hover{
+    transform: scale(1.05);
+}
+
+
+.red-btn{
+    background: linear-gradient(0deg, #ff00ff 0%, #ff80c0 100%) !important;
+}
+
+.top{
+    display: inline-block;
+    margin-right: 90px;
+}
+.top button{
+    width: 100px;
+}
+
+.right{
+    display: flex;
+    flex-direction: column;
+    margin-left: 385px;
+    margin-top: -63px;
+}
+.right button{
+    height: 80px;
+}
+
+.left{
+    position: relative;
+    display: inline-block;
+    top: -360px;
+    margin-right: 83px;
+}
+.left button{
+    margin: 3px;
+    width: 100px;
+}
+
+.history{
+    height: 400px;
+    max-height: auto;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    width: 380px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    gap: 1px;
+    border: none;
+    border-radius: 7px;
+    box-shadow: 0 5px 30px 13px #408080;
+    background-color: white;
+    transition: 0.4s;
+    z-index: 5;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.history button{
+    height: 35px;
+    width: 100px;
+    border: none;
+    border-radius: 3px;
+    outline: none;
+    cursor: pointer;
+    margin-bottom: 10px;
+    background-color: #0000ff;
+    transition: 0.4s;
+}
+
+.history button img{
+    height: 20px;
+    margin-top: 5px;
+}
+
+.history button:hover{
+    transform: scale(1.05);
+}
+
+.history p{
+    font-weight: 1000;
+    font-size: 2.2rem;
+}
+
+.history div{
+    border: 4px solid rgb(10, 132, 10);
+    width: 100%;
+    margin: 10px;
+    height: 30px;
+    padding: 10px;
+    font-weight: 800;
+    font-size: 1.7rem;
+}
+
+button:focus,
+button:active{
+    -webkit-tap-highlight-color: transparent;
+}
+
+.percent{
+    width: 250px;
+    height: 370px;
+    background-color: #ffff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    gap: 22px;
+    border-radius: 7px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 5;
+    transition: 0.6s;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.percent input{
+    width: 200px;
+    height: 25px;
+    border: none;
+    border-radius: 3px;
+    outline: none;
+    padding: 10px;
+    box-shadow: 1px 2px 10px 1px #00ade636;
+}
+
+.percent button{
+    width: 120px;
+    height: 35px;
+    border: none;
+    border-radius: 4px;
+    background-color: #0000ff;
+    color: #ffff;
+    font-weight: 600;
+    cursor: pointer;
+}
